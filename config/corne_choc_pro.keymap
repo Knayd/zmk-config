@@ -243,10 +243,10 @@
         game_layer {
             display-name = "GAMING";
             bindings = <
-                &kp ESC &kp TAB     &kp Q   &kp W       &kp E       &kp R     _______      _______ _______    &kp UP      _______ _______ _______ _______
-                _______ &kp LSHIFT  &kp A   &kp S       &kp D       &kp F     _______      _______ &kp LEFT   &kp DOWN    &kp RIGHT _______ _______ _______
-                _______ &kp LCTRL   _______ _______     _______     _______                        _______    _______     _______ _______ _______ _______
-                                            _______     &kp SPACE   &kp RET                        _______    &kp SPACE   _______
+                &kp ESC &kp TAB     &kp Q   &kp W       &kp E       &kp R     _______      _______ _______  _______     &kp UP      _______     _______ _______
+                _______ &kp LSHIFT  &kp A   &kp S       &kp D       &kp F     _______      _______ _______  &kp LEFT    &kp DOWN    &kp RIGHT   _______ _______
+                _______ &kp LCTRL   _______ _______     _______     _______                        _______  _______     _______     _______     _______ _______
+                                            _______     &kp SPACE   &kp RET                        _______  &kp SPACE   _______
             >;
         };
 
